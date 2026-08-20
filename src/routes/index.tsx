@@ -53,7 +53,10 @@ function Home() {
   const scale = useTransform(scrollYProgress, [0, 1], [1, 1.12]);
   const fade = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
-  const signature = [menu[4].items[0], menu[3].items[0], menu[6].items[0]];
+  const signature = menu
+    .flatMap((category) => category.items)
+    .filter((item) => item.popular)
+    .slice(0, 3);
 
   return (
     <>
