@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { ArrowRight, Award, Clock, UtensilsCrossed } from "lucide-react";
 
 import hero from "@/assets/hero.jpg";
-import heroVideo from "@/assets/hero-video.mp4.asset.json";
+import heroVideo from "@/assets/hero-video.mp4";
 import interior from "@/assets/interior.jpg";
 import steak from "@/assets/dish-steak.jpg";
 import seafood from "@/assets/dish-seafood.jpg";
@@ -62,7 +62,7 @@ function Home() {
     <>
       <section ref={heroRef} className="relative isolate flex min-h-screen items-center overflow-hidden">
         <motion.video
-          src={heroVideo.url}
+          src={heroVideo}
           poster={hero}
           autoPlay
           muted
