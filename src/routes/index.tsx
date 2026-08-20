@@ -4,6 +4,7 @@ import { useRef } from "react";
 import { ArrowRight, Award, Clock, UtensilsCrossed } from "lucide-react";
 
 import hero from "@/assets/hero.jpg";
+import heroVideo from "@/assets/hero-video.mp4.asset.json";
 import interior from "@/assets/interior.jpg";
 import steak from "@/assets/dish-steak.jpg";
 import seafood from "@/assets/dish-seafood.jpg";
@@ -52,17 +53,23 @@ function Home() {
   const scale = useTransform(scrollYProgress, [0, 1], [1, 1.12]);
   const fade = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
 
-  const signature = [menu[4].items[0], menu[3].items[0], menu[6].items[0]];
+  const signature = menu
+    .flatMap((category) => category.items)
+    .filter((item) => item.popular)
+    .slice(0, 3);
 
   return (
     <>
       <section ref={heroRef} className="relative isolate flex min-h-screen items-center overflow-hidden">
-        <motion.img
-          src={hero}
-          alt="Chef plating a signature dish at Luxor"
-          width={1920}
-          height={1280}
-          fetchPriority="high"
+        <motion.video
+          src={heroVideo.url}
+          poster={hero}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label="Chefs at work in the Luxor kitchen"
           style={{ y, scale }}
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />
