@@ -1,158 +1,87 @@
-# Grand Table Experience
+<div align="center">
 
-I'm building a luxury fine dining restaurant website and need production-ready code. Create a **fully functional, high-converting Next.js restaurant website** that delivers a premium, Michelin-star caliber experience.
+# LUXOR
+### *An Unforgettable Fine Dining Experience*
 
-## Brand & Design System
 
-**Color Palette:**
 
-- Deep Black (#0B0B0B) — primary background
 
-- Gold (#D4AF37) — accents and highlights
+[![Live Website](https://shields.io)](https://vercel.app)
+[![TypeScript](https://shields.io)](https://typescriptlang.org)
+[![React](https://shields.io)](https://react.dev)
+[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
 
-- White (#FFFFFF) — text and contrast
+**Crafted with passion, served with perfection.**  
+A luxury, Michelin-star caliber fine dining web application built for **Luxor** (Est. 2004 · San Francisco).
 
-- Dark Gray (#1A1A1A) — secondary backgrounds
+[Explore Live Website →](https://vercel.app) · [View Menu](https://vercel.app) · [Book a Table](https://vercel.app)
 
-**Typography:**
+<br />
 
-- Headings: Playfair Display
+<img src="https://vercel.app" alt="The candlelit dining room at Luxor" width="100%" />
 
-- Body: Inter
+</div>
 
-**Visual Effects:**
+---
 
-- Smooth scroll behavior
+## 📸 Culinary & Interior Showcase
 
-- Fade-in animations on scroll
+> *A glimpse into Luxor's seasonal tasting plates and candlelit dining atmosphere.*
 
-- Luxury hover effects with subtle transitions
+| Signature Seafood | Dry-Aged & Wagyu | Artisanal Desserts |
+| :---: | :---: | :---: |
+| <img src="https://vercel.app" alt="Oscietra Caviar Tartlet" width="280" /> | <img src="https://vercel.app" alt="Hand-cut A5 Wagyu Tartare" width="280" /> | <img src="https://vercel.app" alt="Fine Dining Dessert" width="280" /> |
+| **Oscietra Caviar Tartlet** · *\$46* | **A5 Wagyu Tartare** · *\$38* | **Seasonal Tasting Finale** |
 
-- Parallax hero section
+---
 
-- Glassmorphism navigation bar
+## ✨ Key Features
 
-## Tech Stack
+- **Immersive Editorial Hero:** Full-screen luxury presentation with floating dish photography, smooth scroll choreography, and dual conversion CTAs (*Reserve a Table* & *Explore Menu*).
+- **9 Complete, Functional Pages:**
+  1. **Home** — Brand story, signature à la carte highlights, guest reviews, and reservation callout.
+  2. **About** — 22 years of hospitality heritage, 3 national culinary awards, and quarterly farm-to-table menu philosophy.
+  3. **Menu** — Filterable dining catalog (*Starters, Soups, Main Course, Seafood, Steaks, Pasta, Desserts, Drinks, Wine Collection*) with *Popular* tags and dietary icons.
+  4. **Chef's Specials** — Executive chef profile, accolades, and signature tasting creations.
+  5. **Gallery** — Masonry visual grid with interactive lightbox preview.
+  6. **Reservations** — Validated booking form (60-day advance reservation window) with instant confirmation UI.
+  7. **Events & Catering** — Private dining room bookings (up to 60+ guests), corporate gatherings, and full venue buy-outs.
+  8. **Testimonials** — Press and guest reviews from food critics, event planners, and regulars.
+  9. **Contact** — Interactive location map, Nob Hill address, hours, newsletter subscription, and direct inquiry form.
 
-- **Framework:** Next.js with App Router
+---
 
-- **Language:** TypeScript
+## 🎨 Brand & Design System
 
-- **Styling:** Tailwind CSS
+| Token | Value | Usage |
+| :--- | :--- | :--- |
+| **Deep Black** | `#0B0B0B` | Primary canvas & luxury dark backgrounds |
+| **Champagne Gold** | `#D4AF37` | Accents, borders, active badges & primary CTAs |
+| **Charcoal Gray** | `#1A1A1A` | Elevated cards, form surfaces & modals |
+| **Crisp White** | `#FFFFFF` | High-contrast editorial typography |
+| **Display Font** | `Playfair Display` | Serif headings & section titles |
+| **Body Font** | `Inter` | Clean sans-serif UI copy, pricing & navigation |
 
-- **Animations:** Framer Motion
+---
 
-- **Icons:** Lucide Icons
+## 🛠️ Tech Stack
 
-- **Performance:** Image optimization, lazy loading, responsive images
+- **Frontend:** React, TypeScript, Vite
+- **Styling:** Tailwind CSS (custom dark/gold theme tokens & glassmorphism header)
+- **Motion & UI:** Framer Motion, Lucide Icons
+- **Hosting & CI/CD:** [Vercel](https://vercel.app)
 
-## Core Requirements
+---
 
-**Performance & UX:**
+## 🚀 Local Setup & Development
 
-- Mobile-first responsive design
+### Prerequisites
+- **Node.js** `v18+` and **npm** (recommended: install via [nvm](https://github.com))
 
-- SEO optimized (meta tags, structured data, Open Graph)
+### Installation
 
-- Accessibility compliant (WCAG 2.1 AA standard)
+```bash
+# 1. Clone the repository
+git clone https://github.com<your-username>/<your-repo-name>.git
+cd <your-repo-name>
 
-- Fast loading times with optimized images
-
-- Sticky navigation bar across all pages
-
-**Pages to Build (9 total):**
-
-1. **Home** — Hero with full-screen background video of food preparation, headline "An Unforgettable Fine Dining Experience," subtitle "Crafted with passion, served with perfection," dual CTA buttons (Reserve a Table, Explore Menu), animated floating food images
-
-2. **About** — Restaurant story, premium interior photography, awards & achievements, years of experience, dining philosophy
-
-3. **Our Menu** — Card-based layout organized by category (Starters, Soups, Main Course, Seafood, Steaks, Pasta, Desserts, Drinks, Wine Collection). Each item displays: high-quality image, description, price, "Popular" badge (where applicable), dietary icons (vegetarian/spicy)
-
-4. **Chef's Specials** — Chef profile with portrait, experience summary, awards, signature dishes showcase
-
-5. **Gallery** — Masonry layout with lightbox preview; include kitchen, interior, food photography, and customer moments
-
-6. **Reservations** — Functional form capturing: name, email, phone, guest count, date, time, special requests. Provide instant confirmation UI post-submission
-
-7. **Events & Catering** — Showcase: birthday parties, corporate events, private dining, wedding catering. Include custom event booking capability
-
-8. **Testimonials** — Customer reviews with star ratings, profile photos, smooth carousel navigation
-
-9. **Contact** — Interactive Google Map embed, address, phone, email, opening hours, social media icons, WhatsApp integration button
-
-## Component Architecture
-
-**Must Include:**
-
-- Reusable component structure (Header, Hero, MenuCard, TestimonialCard, Footer, etc.)
-
-- Image optimization with `next/image` for all visuals
-
-- Form validation and error handling
-
-- Skeleton loaders for dynamic content
-
-- Smooth page transitions
-
-**Navigation:**
-
-- Sticky header with smooth scroll-to-section links
-
-- Mobile hamburger menu with smooth animation
-
-- Footer with quick links, newsletter signup, social icons
-
-## Data & Integration
-
-- **Reservation Form:** Validate inputs, display success confirmation
-
-- **Contact Form:** Email validation, success state
-
-- **Google Maps:** Embed restaurant location
-
-- **WhatsApp Button:** Link to WhatsApp chat (use placeholder number; can be customized)
-
-- **Menu Data:** Structure as JSON/objects for easy updates (items, prices, categories, dietary tags)
-
-## Deliverables
-
-Return a **complete, production-ready Next.js project** with:
-
-- All 9 pages fully functional and styled
-
-- Complete component library
-
-- Mobile and desktop responsive layouts
-
-- All animations and effects implemented
-
-- Forms with validation
-
-- Optimized images and lazy loading
-
-- Clean, well-organized file structure
-
-- Ready to deploy
-
-The website must feel luxurious, trustworthy, and conversion-focused—every interaction should reinforce premium fine dining quality and encourage reservations.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/57f5e587-3c0b-4301-af3f-b86b3d382b62).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
