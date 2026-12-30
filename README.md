@@ -3,41 +3,18 @@
 # LUXOR
 ### *An Unforgettable Fine Dining Experience*
 
-
-
-
-[![Live Website](https://shields.io)](https://vercel.app)
-[![TypeScript](https://shields.io)](https://typescriptlang.org)
-[![React](https://shields.io)](https://react.dev)
-[![Tailwind CSS](https://shields.io)](https://tailwindcss.com)
-
 **Crafted with passion, served with perfection.**  
 A luxury, Michelin-star caliber fine dining web application built for **Luxor** (Est. 2004 · San Francisco).
 
-[Explore Live Website →](https://vercel.app) · [View Menu](https://vercel.app) · [Book a Table](https://vercel.app)
-
-<br />
-
-<img src="https://vercel.app" alt="The candlelit dining room at Luxor" width="100%" />
+### 🌐 Live Website: [[https://Luxor.com](https://grand-table-experience.vercel.app/)]
 
 </div>
 
 ---
 
-## 📸 Culinary & Interior Showcase
-
-> *A glimpse into Luxor's seasonal tasting plates and candlelit dining atmosphere.*
-
-| Signature Seafood | Dry-Aged & Wagyu | Artisanal Desserts |
-| :---: | :---: | :---: |
-| <img src="https://vercel.app" alt="Oscietra Caviar Tartlet" width="280" /> | <img src="https://vercel.app" alt="Hand-cut A5 Wagyu Tartare" width="280" /> | <img src="https://vercel.app" alt="Fine Dining Dessert" width="280" /> |
-| **Oscietra Caviar Tartlet** · *\$46* | **A5 Wagyu Tartare** · *\$38* | **Seasonal Tasting Finale** |
-
----
-
 ## ✨ Key Features
 
-- **Immersive Editorial Hero:** Full-screen luxury presentation with floating dish photography, smooth scroll choreography, and dual conversion CTAs (*Reserve a Table* & *Explore Menu*).
+- **Immersive Editorial Hero:** Full-screen luxury presentation with floating dish visuals, smooth scroll choreography, and dual conversion CTAs (*Reserve a Table* & *Explore Menu*).
 - **9 Complete, Functional Pages:**
   1. **Home** — Brand story, signature à la carte highlights, guest reviews, and reservation callout.
   2. **About** — 22 years of hospitality heritage, 3 national culinary awards, and quarterly farm-to-table menu philosophy.
@@ -48,6 +25,14 @@ A luxury, Michelin-star caliber fine dining web application built for **Luxor** 
   7. **Events & Catering** — Private dining room bookings (up to 60+ guests), corporate gatherings, and full venue buy-outs.
   8. **Testimonials** — Press and guest reviews from food critics, event planners, and regulars.
   9. **Contact** — Interactive location map, Nob Hill address, hours, newsletter subscription, and direct inquiry form.
+
+---
+
+## 🍽️ Featured Menu Highlights
+
+- **Oscietra Caviar Tartlet** (`$46`) — Buckwheat shell, crème fraîche, chive oil, 12g Oscietra
+- **Wagyu Tartare** (`$38`) — Hand-cut A5 wagyu, smoked yolk, nasturtium, brioche crisp
+- **Lobster Bisque** (`$26`) — Cognac cream, tarragon oil, poached claw meat
 
 ---
 
@@ -69,19 +54,19 @@ A luxury, Michelin-star caliber fine dining web application built for **Luxor** 
 - **Frontend:** React, TypeScript, Vite
 - **Styling:** Tailwind CSS (custom dark/gold theme tokens & glassmorphism header)
 - **Motion & UI:** Framer Motion, Lucide Icons
-- **Hosting & CI/CD:** [Vercel](https://vercel.app)
+- **Hosting:** Vercel
 
 ---
 
 ## 🚀 Local Setup & Development
 
 ### Prerequisites
-- **Node.js** `v18+` and **npm** (recommended: install via [nvm](https://github.com))
+- **Node.js** `v18+` and **npm**
 
 ### Installation
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone <your-repository-url>
+cd <your-repository-name>
 
